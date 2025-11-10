@@ -2,10 +2,18 @@
 
 > A comprehensive React-powered redesign of LinkedIn that addresses core UX issues through functional minimalism, intelligent content organization, and thoughtful micro-interactions. Built with TypeScript, TailwindCSS, and Framer Motion.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-0A66C2?style=for-the-badge&logo=vercel)](https://better-linked-in.vercel.app/)
+
 ![React](https://img.shields.io/badge/React-18-61dafb?style=flat&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat&logo=typescript)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38bdf8?style=flat&logo=tailwindcss)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+## 🌐 Live Demo
+
+**[View Live Project →](https://better-linked-in.vercel.app/)**
+
+Experience the complete redesign in action at: `https://better-linked-in.vercel.app/`
 
 ## 📋 Table of Contents
 
@@ -159,7 +167,7 @@ Content is organized using:
 - Infinite scroll with loading indicators
 
 **Access:**
-- Direct: `http://localhost:3000/`
+- Direct: `https://better-linked-in.vercel.app/`
 - UI: Click LinkedIn logo or "Home" nav icon
 
 ---
@@ -181,7 +189,7 @@ Content is organized using:
 - Salary range shown upfront (transparency)
 
 **Access:**
-- Direct: `http://localhost:3000/jobs`
+- Direct: `https://better-linked-in.vercel.app/jobs`
 - UI: "Jobs" icon in top navigation
 
 ---
@@ -202,7 +210,7 @@ Content is organized using:
 - One-click accept/ignore without confirmation modals
 
 **Access:**
-- Direct: `http://localhost:3000/mynetwork`
+- Direct: `https://better-linked-in.vercel.app/mynetwork`
 - UI: "Network" icon in top navigation, or "My Network Page" link in MeCard
 
 ---
@@ -224,7 +232,7 @@ Content is organized using:
 - Auto-expanding textarea (no overflow or scrolling)
 
 **Access:**
-- Direct: `http://localhost:3000/messaging`
+- Direct: `https://better-linked-in.vercel.app/messaging`
 - UI: "Messaging" icon in top navigation, or "Messages" button in MeCard
 
 ---
@@ -246,7 +254,7 @@ Content is organized using:
 - Actions previewed in-place (no need to click through)
 
 **Access:**
-- Direct: `http://localhost:3000/notifications`
+- Direct: `https://better-linked-in.vercel.app/notifications`
 - UI: "Notifications" bell icon in top navigation, or "Notifications" button in MeCard
 
 ---
@@ -268,7 +276,7 @@ Content is organized using:
 - Edit mode clearly separated from view mode
 
 **Access:**
-- Direct: `http://localhost:3000/profile`
+- Direct: `https://better-linked-in.vercel.app/profile`
 - UI: Click your name/avatar in MeCard or top navigation "Me" dropdown
 
 ---
@@ -289,8 +297,8 @@ Content is organized using:
 - Social leaderboards add friendly competition
 
 **Access:**
-- Direct: `http://localhost:3000/games`
-- UI: "Games" icon in top navigation (dice emoji 🎲)
+- Direct: `https://better-linked-in.vercel.app/games`
+- UI: Top navigation "Me" dropdown 
 
 ---
 
@@ -314,7 +322,7 @@ Content is organized using:
 - Tab overflow prevents horizontal scrolling
 
 **Access:**
-- Direct: `http://localhost:3000/search?q=software engineer`
+- Direct: `https://better-linked-in.vercel.app/search?q=software engineer`
 - UI: Enter query in top navigation search bar
 
 ---
@@ -336,7 +344,7 @@ Content is organized using:
 - Employee directory helps networking
 
 **Access:**
-- Direct: `http://localhost:3000/company/123`
+- Direct: `https://better-linked-in.vercel.app/company/123`
 - UI: Click company name from job posting, search result, or post
 
 ---
@@ -368,7 +376,7 @@ Content is organized using:
 - Privacy controls prominently displayed (trust building)
 
 **Access:**
-- Direct: `http://localhost:3000/settings`
+- Direct: `https://better-linked-in.vercel.app/settings`
 - UI: Top navigation "Me" dropdown → "Settings"
 
 ---
@@ -452,7 +460,7 @@ Content is organized using:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/better-linkedin.git
+git clone https://github.com/Mrigank005/Better-Linkedin.git
 cd better-linkedin
 
 # Install dependencies
@@ -463,6 +471,8 @@ npm run dev
 ```
 
 The app will open at `http://localhost:3000`
+
+**Live Demo:** Visit [https://better-linked-in.vercel.app/](https://better-linked-in.vercel.app/) to see the deployed version.
 
 ### Development Commands
 
