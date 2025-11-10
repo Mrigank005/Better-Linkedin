@@ -618,19 +618,6 @@ transition={{ duration: 0.3, ease: 'easeOut' }}
 - **Screen Readers**: ARIA labels on icons and interactive elements
 - **Semantic HTML**: Proper heading hierarchy, landmarks
 
-### Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| `Tab` | Navigate forward |
-| `Shift+Tab` | Navigate backward |
-| `Enter` | Activate button/link |
-| `Esc` | Close modals/dropdowns |
-| `Alt+H` | Go to Home |
-| `Alt+J` | Go to Jobs |
-| `Alt+N` | Go to Network |
-| `Alt+M` | Go to Messaging |
-
 ---
 
 ## 📱 Browser Support
