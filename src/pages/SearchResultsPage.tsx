@@ -6,7 +6,7 @@ import TabNavigation from '@/components/shared/TabNavigation';
 import JobCard from '@/components/shared/JobCard';
 import { useTabs } from '@/hooks';
 import { JOB_FILTERS, PEOPLE_FILTERS } from '@/utils/constants';
-import type { Job, Connection, Company } from '@/types';
+import type { Job } from '@/types';
 
 // Mock search results
 const mockJobs: Job[] = [
