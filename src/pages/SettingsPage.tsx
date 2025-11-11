@@ -214,15 +214,15 @@ const SettingsPage: React.FC = () => {
         mainContent={
           <div className="space-y-4">
             {/* Breadcrumb */}
-            <div className="card p-4">
+            <div className="card p-3 sm:p-4">
               <button
                 onClick={() => setSelectedCategory(null)}
-                className="text-sm text-linkedin-blue hover:underline flex items-center gap-1"
+                className="text-xs sm:text-sm text-linkedin-blue hover:underline flex items-center gap-1"
               >
                 ← Back to Settings
               </button>
-              <h1 className="text-h1 font-bold mt-2">{category?.title}</h1>
-              <p className="text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
+              <h1 className="text-lg sm:text-h1 font-bold mt-2">{category?.title}</h1>
+              <p className="text-xs sm:text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
                 {category?.description}
               </p>
             </div>
@@ -230,18 +230,18 @@ const SettingsPage: React.FC = () => {
             {/* Settings List */}
             <div className="card divide-y divide-gray-200 dark:divide-gray-700">
               {settingsList.map((setting) => (
-                <div key={setting.id} className="p-6">
-                  <div className="flex items-start justify-between gap-4">
-                    <div className="flex-1">
-                      <h3 className="font-semibold text-base">{setting.label}</h3>
+                <div key={setting.id} className="p-4 sm:p-6">
+                  <div className="flex flex-col sm:flex-row items-start justify-between gap-3 sm:gap-4">
+                    <div className="flex-1 min-w-0 w-full sm:w-auto">
+                      <h3 className="font-semibold text-sm sm:text-base">{setting.label}</h3>
                       {setting.description && (
-                        <p className="text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
+                        <p className="text-xs sm:text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
                           {setting.description}
                         </p>
                       )}
                     </div>
 
-                    <div className="flex-shrink-0">
+                    <div className="flex-shrink-0 w-full sm:w-auto">
                       {setting.type === 'toggle' && (
                         <button
                           onClick={() => handleToggle(setting.id)}
@@ -263,7 +263,7 @@ const SettingsPage: React.FC = () => {
                         <select
                           value={settings[setting.id] as string}
                           onChange={(e) => setSettings(prev => ({ ...prev, [setting.id]: e.target.value }))}
-                          className="px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-linkedin-blue"
+                          className="w-full sm:w-auto px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-linkedin-blue"
                         >
                           {setting.options?.map((option) => (
                             <option key={option} value={option.toLowerCase()}>
@@ -274,7 +274,7 @@ const SettingsPage: React.FC = () => {
                       )}
 
                       {setting.type === 'link' && (
-                        <button className="text-sm text-linkedin-blue hover:underline">
+                        <button className="text-xs sm:text-sm text-linkedin-blue hover:underline">
                           Edit →
                         </button>
                       )}
@@ -286,24 +286,24 @@ const SettingsPage: React.FC = () => {
 
             {/* Additional Info */}
             {selectedCategory === 'data' && (
-              <div className="card p-6 space-y-4">
-                <h2 className="text-h2 font-bold">Your Data Rights</h2>
+              <div className="card p-4 sm:p-6 space-y-4">
+                <h2 className="text-lg sm:text-h2 font-bold">Your Data Rights</h2>
                 <div className="space-y-3">
-                  <button className="w-full text-left p-4 border border-gray-200 dark:border-gray-700 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
-                    <h3 className="font-semibold text-base">Download Your Data</h3>
-                    <p className="text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
+                  <button className="w-full text-left p-3 sm:p-4 border border-gray-200 dark:border-gray-700 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+                    <h3 className="font-semibold text-sm sm:text-base">Download Your Data</h3>
+                    <p className="text-xs sm:text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
                       Request a copy of all your LinkedIn data
                     </p>
                   </button>
-                  <button className="w-full text-left p-4 border border-gray-200 dark:border-gray-700 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
-                    <h3 className="font-semibold text-base">Manage Third-Party Apps</h3>
-                    <p className="text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
+                  <button className="w-full text-left p-3 sm:p-4 border border-gray-200 dark:border-gray-700 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+                    <h3 className="font-semibold text-sm sm:text-base">Manage Third-Party Apps</h3>
+                    <p className="text-xs sm:text-sm text-text-secondary dark:text-text-secondary-dark mt-1">
                       View and revoke access for connected applications
                     </p>
                   </button>
-                  <button className="w-full text-left p-4 border border-red-200 dark:border-red-900 rounded-lg hover:bg-red-50 dark:hover:bg-red-950 transition-colors text-red-600 dark:text-red-400">
-                    <h3 className="font-semibold text-base">Close Account</h3>
-                    <p className="text-sm mt-1">
+                  <button className="w-full text-left p-3 sm:p-4 border border-red-200 dark:border-red-900 rounded-lg hover:bg-red-50 dark:hover:bg-red-950 transition-colors text-red-600 dark:text-red-400">
+                    <h3 className="font-semibold text-sm sm:text-base">Close Account</h3>
+                    <p className="text-xs sm:text-sm mt-1">
                       Permanently delete your LinkedIn account and all associated data
                     </p>
                   </button>
@@ -312,21 +312,21 @@ const SettingsPage: React.FC = () => {
             )}
 
             {selectedCategory === 'premium' && (
-              <div className="card p-6">
-                <div className="text-center py-8">
-                  <div className="text-6xl mb-4">⭐</div>
-                  <h2 className="text-h2 font-bold mb-2">Try Premium Free</h2>
-                  <p className="text-text-secondary dark:text-text-secondary-dark mb-6">
+              <div className="card p-4 sm:p-6">
+                <div className="text-center py-6 sm:py-8">
+                  <div className="text-4xl sm:text-6xl mb-4">⭐</div>
+                  <h2 className="text-lg sm:text-h2 font-bold mb-2">Try Premium Free</h2>
+                  <p className="text-xs sm:text-sm text-text-secondary dark:text-text-secondary-dark mb-4 sm:mb-6 px-4">
                     Unlock exclusive features and insights with LinkedIn Premium
                   </p>
-                  <button className="btn-primary">Start Free Trial</button>
+                  <button className="btn-primary text-sm sm:text-base">Start Free Trial</button>
                 </div>
               </div>
             )}
           </div>
         }
         rightColumn={
-          <div className="space-y-4">
+          <div className="hidden lg:block space-y-4">
             <div className="card p-4">
               <h3 className="font-semibold text-base mb-3">Need Help?</h3>
               <p className="text-sm text-text-secondary dark:text-text-secondary-dark mb-3">
@@ -353,17 +353,17 @@ const SettingsPage: React.FC = () => {
       mainContent={
         <div className="space-y-4">
           {/* Search Bar */}
-          <div className="card p-4 sticky top-16 z-10 shadow-md">
+          <div className="card p-3 sm:p-4 sticky top-16 z-10 shadow-md">
             <div className="relative">
               <input
                 type="text"
                 placeholder="Search settings..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full px-4 py-2 pl-10 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-linkedin-blue"
+                className="w-full px-3 sm:px-4 py-2 pl-9 sm:pl-10 text-sm border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-linkedin-blue"
               />
               <svg
-                className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400"
+                className="absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -379,39 +379,41 @@ const SettingsPage: React.FC = () => {
           </div>
 
           {/* Settings Categories Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 gap-4">
             {filteredCategories.map((category) => (
               <motion.div
                 key={category.id}
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
+                whileHover={{ scale: 1.01 }}
+                whileTap={{ scale: 0.99 }}
               >
                 <button
                   onClick={() => setSelectedCategory(category.id)}
-                  className="card p-6 w-full h-full min-h-[240px] text-left hover:shadow-card-hover transition-shadow group flex flex-col"
+                  className="card p-4 sm:p-6 w-full text-left hover:shadow-card-hover transition-shadow group flex flex-row sm:flex-col items-start sm:items-stretch gap-4 sm:gap-0"
                 >
-                  <div className="text-4xl mb-3">{category.icon}</div>
-                  <h2 className="text-h2 font-bold mb-2 group-hover:text-linkedin-blue transition-colors break-words">
-                    {category.title}
-                  </h2>
-                  <p className="text-sm text-text-secondary dark:text-text-secondary-dark mb-4 line-clamp-3 flex-grow">
-                    {category.description}
-                  </p>
-                  <div className="flex items-center text-sm text-linkedin-blue mt-auto">
-                    <span>Manage</span>
-                    <svg
-                      className="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M9 5l7 7-7 7"
-                      />
-                    </svg>
+                  <div className="text-3xl sm:text-4xl mb-0 sm:mb-3 flex-shrink-0">{category.icon}</div>
+                  <div className="flex-1 min-w-0">
+                    <h2 className="text-base sm:text-h2 font-bold mb-1 sm:mb-2 group-hover:text-linkedin-blue transition-colors">
+                      {category.title}
+                    </h2>
+                    <p className="text-xs sm:text-sm text-text-secondary dark:text-text-secondary-dark mb-2 sm:mb-4 line-clamp-2 sm:line-clamp-3">
+                      {category.description}
+                    </p>
+                    <div className="flex items-center text-xs sm:text-sm text-linkedin-blue">
+                      <span>Manage</span>
+                      <svg
+                        className="w-3 h-3 sm:w-4 sm:h-4 ml-1 transform group-hover:translate-x-1 transition-transform"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth={2}
+                          d="M9 5l7 7-7 7"
+                        />
+                      </svg>
+                    </div>
                   </div>
                 </button>
               </motion.div>
@@ -428,7 +430,7 @@ const SettingsPage: React.FC = () => {
         </div>
       }
       rightColumn={
-        <div className="space-y-4">
+        <div className="hidden lg:block space-y-4">
           <div className="card p-4">
             <h3 className="font-semibold text-base mb-3">Quick Actions</h3>
             <div className="space-y-2">
